@@ -1,0 +1,23 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+article {
+  width: 300px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 30px;
+  justify-content: space-between;
+  overflow: hidden;
+  gap: 10px;
+  background-color: rgb(252, 245, 223);
+  color: #71200a;
+  padding: 2em;
+}
+h3 {
+  font-size: 25px;
+}
+
+p {
+  line-height: 22px;
+}
